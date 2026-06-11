@@ -1,0 +1,544 @@
+Release 14.7 - xst P.20131013 (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+--> 
+Parameter TMPDIR set to xst/projnav.tmp
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.01 secs
+ 
+--> 
+Parameter xsthdpdir set to xst
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.01 secs
+ 
+--> 
+Reading design: controller.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) Design Hierarchy Analysis
+  4) HDL Analysis
+  5) HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Advanced HDL Synthesis
+     6.1) Advanced HDL Synthesis Report
+  7) Low Level Synthesis
+  8) Partition Report
+  9) Final Report
+	9.1) Device utilization summary
+	9.2) Partition Resource Summary
+	9.3) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : "controller.prj"
+Input Format                       : mixed
+Ignore Synthesis Constraint File   : NO
+
+---- Target Parameters
+Output File Name                   : "controller"
+Output Format                      : NGC
+Target Device                      : xc3s1200e-4-fg320
+
+---- Source Options
+Top Module Name                    : controller
+Automatic FSM Extraction           : YES
+FSM Encoding Algorithm             : Auto
+Safe Implementation                : No
+FSM Style                          : LUT
+RAM Extraction                     : Yes
+RAM Style                          : Auto
+ROM Extraction                     : Yes
+Mux Style                          : Auto
+Decoder Extraction                 : YES
+Priority Encoder Extraction        : Yes
+Shift Register Extraction          : YES
+Logical Shifter Extraction         : YES
+XOR Collapsing                     : YES
+ROM Style                          : Auto
+Mux Extraction                     : Yes
+Resource Sharing                   : YES
+Asynchronous To Synchronous        : NO
+Multiplier Style                   : Auto
+Automatic Register Balancing       : No
+
+---- Target Options
+Add IO Buffers                     : YES
+Global Maximum Fanout              : 100000
+Add Generic Clock Buffer(BUFG)     : 24
+Register Duplication               : YES
+Slice Packing                      : YES
+Optimize Instantiated Primitives   : NO
+Use Clock Enable                   : Yes
+Use Synchronous Set                : Yes
+Use Synchronous Reset              : Yes
+Pack IO Registers into IOBs        : Auto
+Equivalent register Removal        : YES
+
+---- General Options
+Optimization Goal                  : Speed
+Optimization Effort                : 1
+Keep Hierarchy                     : No
+Netlist Hierarchy                  : As_Optimized
+RTL Output                         : Yes
+Global Optimization                : AllClockNets
+Read Cores                         : YES
+Write Timing Constraints           : NO
+Cross Clock Analysis               : NO
+Hierarchy Separator                : /
+Bus Delimiter                      : <>
+Case Specifier                     : Maintain
+Slice Utilization Ratio            : 100
+BRAM Utilization Ratio             : 100
+Verilog 2001                       : YES
+Auto BRAM Packing                  : NO
+Slice Utilization Ratio Delta      : 5
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "/home/ise/ProFile/Controller/Controller/controller.vhd" in Library work.
+Architecture behavioral of Entity controller is up to date.
+
+=========================================================================
+*                     Design Hierarchy Analysis                         *
+=========================================================================
+Analyzing hierarchy for entity <controller> in library <work> (architecture <behavioral>).
+
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <controller> in library <work> (Architecture <behavioral>).
+Entity <controller> analyzed. Unit <controller> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Performing bidirectional port resolution...
+
+Synthesizing Unit <controller>.
+    Related source file is "/home/ise/ProFile/Controller/Controller/controller.vhd".
+WARNING:Xst:647 - Input <instructions<10:8>> is never used. This port will be preserved and left unconnected if it belongs to a top-level block or it belongs to a sub-block and the hierarchy of this sub-block is preserved.
+    Found finite state machine <FSM_0> for signal <state>.
+    -----------------------------------------------------------------------
+    | States             | 5                                              |
+    | Transitions        | 11                                             |
+    | Inputs             | 5                                              |
+    | Outputs            | 12                                             |
+    | Clock              | CLK                       (rising_edge)        |
+    | Reset              | RST                       (negative)           |
+    | Reset type         | asynchronous                                   |
+    | Reset State        | 000                                            |
+    | Power Up State     | 000                                            |
+    | Encoding           | automatic                                      |
+    | Implementation     | LUT                                            |
+    -----------------------------------------------------------------------
+    Using one-hot encoding for signal <instr>.
+    Found 4x7-bit ROM for signal <showCnt>.
+    Found 1-bit 4-to-1 multiplexer for signal <light<15>>.
+    Found 1-bit 4-to-1 multiplexer for signal <light<11>>.
+    Found 1-bit 4-to-1 multiplexer for signal <light<7>>.
+    Found 19-bit register for signal <bz_debounce_cnt>.
+    Found 19-bit adder for signal <bz_debounce_cnt$addsub0000> created at line 267.
+    Found 1-bit xor2 for signal <bz_debounce_cnt$xor0000> created at line 255.
+    Found 1-bit register for signal <bz_stable>.
+    Found 1-bit register for signal <bz_sync0>.
+    Found 1-bit register for signal <bz_sync1>.
+    Found 1-bit register for signal <bZero_state>.
+    Found 19-bit register for signal <debounce_cnt>.
+    Found 19-bit adder for signal <debounce_cnt$addsub0000> created at line 226.
+    Found 1-bit xor2 for signal <debounce_cnt$xor0000> created at line 208.
+    Found 2-bit up counter for signal <display_mode>.
+    Found 1-bit register for signal <key_stable>.
+    Found 1-bit register for signal <key_sync0>.
+    Found 1-bit register for signal <key_sync1>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred   1 ROM(s).
+	inferred   1 Counter(s).
+	inferred  45 D-type flip-flop(s).
+	inferred   2 Adder/Subtractor(s).
+	inferred   3 Multiplexer(s).
+Unit <controller> synthesized.
+
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# ROMs                                                 : 1
+ 4x7-bit ROM                                           : 1
+# Adders/Subtractors                                   : 2
+ 19-bit adder                                          : 2
+# Counters                                             : 1
+ 2-bit up counter                                      : 1
+# Registers                                            : 9
+ 1-bit register                                        : 7
+ 19-bit register                                       : 2
+# Multiplexers                                         : 3
+ 1-bit 4-to-1 multiplexer                              : 3
+# Xors                                                 : 2
+ 1-bit xor2                                            : 2
+
+=========================================================================
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Analyzing FSM <FSM_0> for best encoding.
+Optimizing FSM <state/FSM> on signal <state[1:3]> with sequential encoding.
+-------------------
+ State | Encoding
+-------------------
+ 000   | 000
+ 001   | 001
+ 010   | 010
+ 011   | 100
+ 100   | 011
+-------------------
+
+=========================================================================
+Advanced HDL Synthesis Report
+
+Macro Statistics
+# FSMs                                                 : 1
+# ROMs                                                 : 1
+ 4x7-bit ROM                                           : 1
+# Adders/Subtractors                                   : 2
+ 19-bit adder                                          : 2
+# Counters                                             : 1
+ 2-bit up counter                                      : 1
+# Registers                                            : 45
+ Flip-Flops                                            : 45
+# Multiplexers                                         : 3
+ 1-bit 4-to-1 multiplexer                              : 3
+# Xors                                                 : 2
+ 1-bit xor2                                            : 2
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+
+Optimizing unit <controller> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+Found area constraint ratio of 100 (+ 5) on block controller, actual ratio is 0.
+
+Final Macro Processing ...
+
+=========================================================================
+Final Register Report
+
+Macro Statistics
+# Registers                                            : 50
+ Flip-Flops                                            : 50
+
+=========================================================================
+
+=========================================================================
+*                           Partition Report                            *
+=========================================================================
+
+Partition Implementation Status
+-------------------------------
+
+  No Partitions were found in this design.
+
+-------------------------------
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : controller.ngr
+Top Level Output File Name         : controller
+Output Format                      : NGC
+Optimization Goal                  : Speed
+Keep Hierarchy                     : No
+
+Design Statistics
+# IOs                              : 51
+
+Cell Usage :
+# BELS                             : 237
+#      GND                         : 1
+#      INV                         : 6
+#      LUT1                        : 36
+#      LUT2                        : 6
+#      LUT3                        : 25
+#      LUT4                        : 70
+#      LUT4_D                      : 1
+#      MUXCY                       : 46
+#      MUXF5                       : 7
+#      VCC                         : 1
+#      XORCY                       : 38
+# FlipFlops/Latches                : 50
+#      FDC                         : 41
+#      FDCE                        : 3
+#      FDP                         : 4
+#      FDPE                        : 2
+# Clock Buffers                    : 2
+#      BUFGP                       : 2
+# IO Buffers                       : 46
+#      IBUF                        : 16
+#      OBUF                        : 30
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 3s1200efg320-4 
+
+ Number of Slices:                       78  out of   8672     0%  
+ Number of Slice Flip Flops:             50  out of  17344     0%  
+ Number of 4 input LUTs:                144  out of  17344     0%  
+ Number of IOs:                          51
+ Number of bonded IOBs:                  48  out of    250    19%  
+ Number of GCLKs:                         2  out of     24     8%  
+
+---------------------------
+Partition Resource Summary:
+---------------------------
+
+  No Partitions were found in this design.
+
+---------------------------
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+clk0                               | BUFGP                  | 47    |
+CLK                                | BUFGP                  | 3     |
+-----------------------------------+------------------------+-------+
+
+Asynchronous Control Signals Information:
+----------------------------------------
+-----------------------------------+------------------------+-------+
+Control Signal                     | Buffer(FF name)        | Load  |
+-----------------------------------+------------------------+-------+
+RST_inv(RST_inv1_INV_0:O)          | NONE(bZero_state)      | 50    |
+-----------------------------------+------------------------+-------+
+
+Timing Summary:
+---------------
+Speed Grade: -4
+
+   Minimum period: 5.886ns (Maximum Frequency: 169.895MHz)
+   Minimum input arrival time before clock: 8.025ns
+   Maximum output required time after clock: 9.313ns
+   Maximum combinational path delay: 13.350ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'clk0'
+  Clock period: 5.886ns (frequency: 169.895MHz)
+  Total number of paths / destination ports: 1291 / 50
+-------------------------------------------------------------------------
+Delay:               5.886ns (Levels of Logic = 7)
+  Source:            debounce_cnt_7 (FF)
+  Destination:       display_mode_0 (FF)
+  Source Clock:      clk0 rising
+  Destination Clock: clk0 rising
+
+  Data Path: debounce_cnt_7 to display_mode_0
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.591   0.622  debounce_cnt_7 (debounce_cnt_7)
+     LUT3:I0->O            1   0.704   0.000  debounce_cnt_cmp_eq0000_wg_lut<0> (debounce_cnt_cmp_eq0000_wg_lut<0>)
+     MUXCY:S->O            1   0.464   0.000  debounce_cnt_cmp_eq0000_wg_cy<0> (debounce_cnt_cmp_eq0000_wg_cy<0>)
+     MUXCY:CI->O           1   0.059   0.000  debounce_cnt_cmp_eq0000_wg_cy<1> (debounce_cnt_cmp_eq0000_wg_cy<1>)
+     MUXCY:CI->O           1   0.059   0.000  debounce_cnt_cmp_eq0000_wg_cy<2> (debounce_cnt_cmp_eq0000_wg_cy<2>)
+     MUXCY:CI->O           1   0.059   0.000  debounce_cnt_cmp_eq0000_wg_cy<3> (debounce_cnt_cmp_eq0000_wg_cy<3>)
+     MUXCY:CI->O          21   0.459   1.163  debounce_cnt_cmp_eq0000_wg_cy<4> (debounce_cnt_cmp_eq0000)
+     LUT3:I2->O            2   0.704   0.447  display_mode_not00011 (display_mode_not0001)
+     FDCE:CE                   0.555          display_mode_0
+    ----------------------------------------
+    Total                      5.886ns (3.654ns logic, 2.232ns route)
+                                       (62.1% logic, 37.9% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'CLK'
+  Clock period: 5.126ns (frequency: 195.084MHz)
+  Total number of paths / destination ports: 13 / 3
+-------------------------------------------------------------------------
+Delay:               5.126ns (Levels of Logic = 3)
+  Source:            state_FSM_FFd3 (FF)
+  Destination:       state_FSM_FFd2 (FF)
+  Source Clock:      CLK rising
+  Destination Clock: CLK rising
+
+  Data Path: state_FSM_FFd3 to state_FSM_FFd2
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q             13   0.591   1.018  state_FSM_FFd3 (state_FSM_FFd3)
+     LUT4:I2->O            6   0.704   0.673  Mmux_light<15>234 (N8)
+     LUT4_D:I3->O          1   0.704   0.424  state_FSM_FFd3-In1 (N5)
+     LUT4:I3->O            1   0.704   0.000  state_FSM_FFd2-In1 (state_FSM_FFd2-In)
+     FDC:D                     0.308          state_FSM_FFd2
+    ----------------------------------------
+    Total                      5.126ns (3.011ns logic, 2.115ns route)
+                                       (58.7% logic, 41.3% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'clk0'
+  Total number of paths / destination ports: 2 / 2
+-------------------------------------------------------------------------
+Offset:              1.946ns (Levels of Logic = 1)
+  Source:            showCtrl (PAD)
+  Destination:       key_sync0 (FF)
+  Destination Clock: clk0 rising
+
+  Data Path: showCtrl to key_sync0
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O             1   1.218   0.420  showCtrl_IBUF (showCtrl_IBUF)
+     FDP:D                     0.308          key_sync0
+    ----------------------------------------
+    Total                      1.946ns (1.526ns logic, 0.420ns route)
+                                       (78.4% logic, 21.6% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'CLK'
+  Total number of paths / destination ports: 34 / 3
+-------------------------------------------------------------------------
+Offset:              8.025ns (Levels of Logic = 6)
+  Source:            instructions<11> (PAD)
+  Destination:       state_FSM_FFd2 (FF)
+  Destination Clock: CLK rising
+
+  Data Path: instructions<11> to state_FSM_FFd2
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O            11   1.218   0.968  instructions_11_IBUF (instructions_11_IBUF)
+     LUT3:I2->O            3   0.704   0.566  Mmux_light<15>2222 (N22)
+     LUT3:I2->O            1   0.704   0.455  light_13_mux00001_SW0 (N33)
+     LUT4:I2->O            3   0.704   0.566  light_13_mux00001 (N2)
+     LUT4_D:I2->O          1   0.704   0.424  state_FSM_FFd3-In1 (N5)
+     LUT4:I3->O            1   0.704   0.000  state_FSM_FFd2-In1 (state_FSM_FFd2-In)
+     FDC:D                     0.308          state_FSM_FFd2
+    ----------------------------------------
+    Total                      8.025ns (5.046ns logic, 2.979ns route)
+                                       (62.9% logic, 37.1% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'CLK'
+  Total number of paths / destination ports: 52 / 14
+-------------------------------------------------------------------------
+Offset:              8.981ns (Levels of Logic = 5)
+  Source:            state_FSM_FFd3 (FF)
+  Destination:       light<7> (PAD)
+  Source Clock:      CLK rising
+
+  Data Path: state_FSM_FFd3 to light<7>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q             13   0.591   1.018  state_FSM_FFd3 (state_FSM_FFd3)
+     LUT4:I2->O            6   0.704   0.748  Mmux_light<15>234 (N8)
+     LUT3:I1->O            1   0.704   0.499  PCWriteCond1 (PCWriteCond)
+     LUT3:I1->O            1   0.704   0.000  Mmux_light<7>_4 (Mmux_light<7>_4)
+     MUXF5:I0->O           1   0.321   0.420  Mmux_light<7>_2_f5 (light_7_OBUF)
+     OBUF:I->O                 3.272          light_7_OBUF (light<7>)
+    ----------------------------------------
+    Total                      8.981ns (6.296ns logic, 2.685ns route)
+                                       (70.1% logic, 29.9% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'clk0'
+  Total number of paths / destination ports: 35 / 15
+-------------------------------------------------------------------------
+Offset:              9.313ns (Levels of Logic = 6)
+  Source:            display_mode_0 (FF)
+  Destination:       light<15> (PAD)
+  Source Clock:      clk0 rising
+
+  Data Path: display_mode_0 to light<15>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCE:C->Q            17   0.591   1.226  display_mode_0 (display_mode_0)
+     LUT4:I0->O            1   0.704   0.595  Mmux_light<15>223 (Mmux_light<15>223)
+     LUT4:I0->O            1   0.704   0.000  Mmux_light<15>240_G (N56)
+     MUXF5:I1->O           1   0.321   0.455  Mmux_light<15>240 (Mmux_light<15>240)
+     LUT4:I2->O            1   0.704   0.000  Mmux_light<15>265_F (N53)
+     MUXF5:I0->O           1   0.321   0.420  Mmux_light<15>265 (light_15_OBUF)
+     OBUF:I->O                 3.272          light_15_OBUF (light<15>)
+    ----------------------------------------
+    Total                      9.313ns (6.617ns logic, 2.696ns route)
+                                       (71.1% logic, 28.9% route)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 112 / 7
+-------------------------------------------------------------------------
+Delay:               13.350ns (Levels of Logic = 10)
+  Source:            instructions<11> (PAD)
+  Destination:       light<11> (PAD)
+
+  Data Path: instructions<11> to light<11>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O            11   1.218   0.968  instructions_11_IBUF (instructions_11_IBUF)
+     LUT3:I2->O            3   0.704   0.566  Mmux_light<15>2222 (N22)
+     LUT3:I2->O            1   0.704   0.455  light_13_mux00001_SW0 (N33)
+     LUT4:I2->O            3   0.704   0.706  light_13_mux00001 (N2)
+     LUT4:I0->O            1   0.704   0.000  Mmux_light<11>_4_SW0_SW11 (Mmux_light<11>_4_SW0_SW1)
+     MUXF5:I1->O           1   0.321   0.455  Mmux_light<11>_4_SW0_SW1_f5 (N51)
+     LUT3:I2->O            1   0.704   0.424  Mmux_light<11>_4_SW0 (N45)
+     LUT4:I3->O            1   0.704   0.000  Mmux_light<11>_4 (Mmux_light<11>_4)
+     MUXF5:I0->O           1   0.321   0.420  Mmux_light<11>_2_f5 (light_11_OBUF)
+     OBUF:I->O                 3.272          light_11_OBUF (light<11>)
+    ----------------------------------------
+    Total                     13.350ns (9.356ns logic, 3.994ns route)
+                                       (70.1% logic, 29.9% route)
+
+=========================================================================
+
+
+Total REAL time to Xst completion: 4.00 secs
+Total CPU time to Xst completion: 0.38 secs
+ 
+--> 
+
+
+Total memory usage is 612004 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :    1 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+

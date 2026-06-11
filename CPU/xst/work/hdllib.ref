@@ -1,0 +1,11 @@
+EN regfile NULL /home/ise/ProFile/CPU/CPU/RegFile.vhd sub00/vhpl04 1781173783
+EN datapath NULL /home/ise/ProFile/CPU/CPU/Datapath.vhd sub00/vhpl06 1781173785
+EN cpu_top NULL /home/ise/ProFile/CPU/CPU/cpu_top.vhd sub00/vhpl08 1781173789
+AR cpu_top behavioral /home/ise/ProFile/CPU/CPU/cpu_top.vhd sub00/vhpl09 1781173790
+EN tb_cpu NULL /home/ise/ProFile/CPU/CPU/tb_cpu.vhd sub00/vhpl10 1781023672
+AR alu behavioral /home/ise/ProFile/CPU/CPU/ALU.vhd sub00/vhpl03 1781173782
+EN controller NULL /home/ise/ProFile/CPU/CPU/controller.vhd sub00/vhpl00 1781173787
+AR datapath behavioral /home/ise/ProFile/CPU/CPU/Datapath.vhd sub00/vhpl07 1781173786
+AR controller behavioral /home/ise/ProFile/CPU/CPU/controller.vhd sub00/vhpl01 1781173788
+AR regfile behavioral /home/ise/ProFile/CPU/CPU/RegFile.vhd sub00/vhpl05 1781173784
+EN alu NULL /home/ise/ProFile/CPU/CPU/ALU.vhd sub00/vhpl02 1781173781

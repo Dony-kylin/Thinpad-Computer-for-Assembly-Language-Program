@@ -1,0 +1,769 @@
+Release 14.7 - xst P.20131013 (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+--> 
+Parameter TMPDIR set to xst/projnav.tmp
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.00 secs
+ 
+--> 
+Parameter xsthdpdir set to xst
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.00 secs
+ 
+--> 
+Reading design: cpu_top.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) Design Hierarchy Analysis
+  4) HDL Analysis
+  5) HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Advanced HDL Synthesis
+     6.1) Advanced HDL Synthesis Report
+  7) Low Level Synthesis
+  8) Partition Report
+  9) Final Report
+	9.1) Device utilization summary
+	9.2) Partition Resource Summary
+	9.3) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : "cpu_top.prj"
+Input Format                       : mixed
+Ignore Synthesis Constraint File   : NO
+
+---- Target Parameters
+Output File Name                   : "cpu_top"
+Output Format                      : NGC
+Target Device                      : xc3s1200e-4-fg320
+
+---- Source Options
+Top Module Name                    : cpu_top
+Automatic FSM Extraction           : YES
+FSM Encoding Algorithm             : Auto
+Safe Implementation                : No
+FSM Style                          : LUT
+RAM Extraction                     : Yes
+RAM Style                          : Auto
+ROM Extraction                     : Yes
+Mux Style                          : Auto
+Decoder Extraction                 : YES
+Priority Encoder Extraction        : Yes
+Shift Register Extraction          : YES
+Logical Shifter Extraction         : YES
+XOR Collapsing                     : YES
+ROM Style                          : Auto
+Mux Extraction                     : Yes
+Resource Sharing                   : YES
+Asynchronous To Synchronous        : NO
+Multiplier Style                   : Auto
+Automatic Register Balancing       : No
+
+---- Target Options
+Add IO Buffers                     : YES
+Global Maximum Fanout              : 100000
+Add Generic Clock Buffer(BUFG)     : 24
+Register Duplication               : YES
+Slice Packing                      : YES
+Optimize Instantiated Primitives   : NO
+Use Clock Enable                   : Yes
+Use Synchronous Set                : Yes
+Use Synchronous Reset              : Yes
+Pack IO Registers into IOBs        : Auto
+Equivalent register Removal        : YES
+
+---- General Options
+Optimization Goal                  : Speed
+Optimization Effort                : 1
+Keep Hierarchy                     : No
+Netlist Hierarchy                  : As_Optimized
+RTL Output                         : Yes
+Global Optimization                : AllClockNets
+Read Cores                         : YES
+Write Timing Constraints           : NO
+Cross Clock Analysis               : NO
+Hierarchy Separator                : /
+Bus Delimiter                      : <>
+Case Specifier                     : Maintain
+Slice Utilization Ratio            : 100
+BRAM Utilization Ratio             : 100
+Verilog 2001                       : YES
+Auto BRAM Packing                  : NO
+Slice Utilization Ratio Delta      : 5
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "/home/ise/ProFile/CPU/CPU/ALU.vhd" in Library work.
+Architecture behavioral of Entity alu is up to date.
+Compiling vhdl file "/home/ise/ProFile/CPU/CPU/RegFile.vhd" in Library work.
+Architecture behavioral of Entity regfile is up to date.
+Compiling vhdl file "/home/ise/ProFile/CPU/CPU/Datapath.vhd" in Library work.
+Architecture behavioral of Entity datapath is up to date.
+Compiling vhdl file "/home/ise/ProFile/CPU/CPU/controller.vhd" in Library work.
+Architecture behavioral of Entity controller is up to date.
+Compiling vhdl file "/home/ise/ProFile/CPU/CPU/cpu_top.vhd" in Library work.
+Entity <cpu_top> compiled.
+Entity <cpu_top> (Architecture <behavioral>) compiled.
+
+=========================================================================
+*                     Design Hierarchy Analysis                         *
+=========================================================================
+Analyzing hierarchy for entity <cpu_top> in library <work> (architecture <behavioral>).
+
+Analyzing hierarchy for entity <Datapath> in library <work> (architecture <behavioral>).
+
+Analyzing hierarchy for entity <Controller> in library <work> (architecture <behavioral>).
+
+Analyzing hierarchy for entity <ALU> in library <work> (architecture <behavioral>).
+
+Analyzing hierarchy for entity <RegFile> in library <work> (architecture <behavioral>).
+
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <cpu_top> in library <work> (Architecture <behavioral>).
+INFO:Xst:1561 - "/home/ise/ProFile/CPU/CPU/cpu_top.vhd" line 198: Mux is complete : default of case is discarded
+INFO:Xst:1561 - "/home/ise/ProFile/CPU/CPU/cpu_top.vhd" line 198: Mux is complete : default of case is discarded
+INFO:Xst:1561 - "/home/ise/ProFile/CPU/CPU/cpu_top.vhd" line 198: Mux is complete : default of case is discarded
+INFO:Xst:1561 - "/home/ise/ProFile/CPU/CPU/cpu_top.vhd" line 198: Mux is complete : default of case is discarded
+INFO:Xst:1561 - "/home/ise/ProFile/CPU/CPU/cpu_top.vhd" line 198: Mux is complete : default of case is discarded
+INFO:Xst:1561 - "/home/ise/ProFile/CPU/CPU/cpu_top.vhd" line 198: Mux is complete : default of case is discarded
+Entity <cpu_top> analyzed. Unit <cpu_top> generated.
+
+Analyzing Entity <Datapath> in library <work> (Architecture <behavioral>).
+Entity <Datapath> analyzed. Unit <Datapath> generated.
+
+Analyzing Entity <ALU> in library <work> (Architecture <behavioral>).
+INFO:Xst:1561 - "/home/ise/ProFile/CPU/CPU/ALU.vhd" line 41: Mux is complete : default of case is discarded
+Entity <ALU> analyzed. Unit <ALU> generated.
+
+Analyzing Entity <RegFile> in library <work> (Architecture <behavioral>).
+Entity <RegFile> analyzed. Unit <RegFile> generated.
+
+Analyzing Entity <Controller> in library <work> (Architecture <behavioral>).
+Entity <Controller> analyzed. Unit <Controller> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Performing bidirectional port resolution...
+INFO:Xst:2679 - Register <regs<0>> in unit <RegFile> has a constant value of 0000000000000000 during circuit operation. The register is replaced by logic.
+
+Synthesizing Unit <Controller>.
+    Related source file is "/home/ise/ProFile/CPU/CPU/controller.vhd".
+WARNING:Xst:647 - Input <Zero> is never used. This port will be preserved and left unconnected if it belongs to a top-level block or it belongs to a sub-block and the hierarchy of this sub-block is preserved.
+    Found finite state machine <FSM_0> for signal <state>.
+    -----------------------------------------------------------------------
+    | States             | 12                                             |
+    | Transitions        | 21                                             |
+    | Inputs             | 8                                              |
+    | Outputs            | 20                                             |
+    | Clock              | clk                       (rising_edge)        |
+    | Reset              | rst                       (positive)           |
+    | Reset type         | asynchronous                                   |
+    | Reset State        | s_if                                           |
+    | Power Up State     | s_if                                           |
+    | Encoding           | automatic                                      |
+    | Implementation     | LUT                                            |
+    -----------------------------------------------------------------------
+    Summary:
+	inferred   1 Finite State Machine(s).
+Unit <Controller> synthesized.
+
+
+Synthesizing Unit <ALU>.
+    Related source file is "/home/ise/ProFile/CPU/CPU/ALU.vhd".
+    Found 16-bit 4-to-1 multiplexer for signal <temp_result>.
+    Found 16-bit addsub for signal <temp_result$addsub0000>.
+    Found 16-bit shifter logical left for signal <temp_result$mux0002> created at line 33.
+    Found 16-bit xor2 for signal <temp_result$xor0000> created at line 28.
+    Summary:
+	inferred   1 Adder/Subtractor(s).
+	inferred  16 Multiplexer(s).
+	inferred   1 Combinational logic shifter(s).
+Unit <ALU> synthesized.
+
+
+Synthesizing Unit <RegFile>.
+    Related source file is "/home/ise/ProFile/CPU/CPU/RegFile.vhd".
+    Found 16-bit 8-to-1 multiplexer for signal <Debug_R1>.
+    Found 16-bit 8-to-1 multiplexer for signal <$varindex0000> created at line 44.
+    Found 16-bit 8-to-1 multiplexer for signal <$varindex0001> created at line 45.
+    Found 112-bit register for signal <regs<1:7>>.
+    Summary:
+	inferred 112 D-type flip-flop(s).
+	inferred  48 Multiplexer(s).
+Unit <RegFile> synthesized.
+
+
+Synthesizing Unit <Datapath>.
+    Related source file is "/home/ise/ProFile/CPU/CPU/Datapath.vhd".
+WARNING:Xst:646 - Signal <ALU_Zero> is assigned but never used. This unconnected signal will be trimmed during the optimization process.
+    Found 16-bit register for signal <A>.
+    Found 16-bit 4-to-1 multiplexer for signal <ALU_B_MUX>.
+    Found 16-bit register for signal <ALUOut>.
+    Found 16-bit register for signal <B>.
+    Found 16-bit register for signal <IR>.
+    Found 16-bit register for signal <MDR>.
+    Found 16-bit register for signal <PC>.
+    Found 3-bit 4-to-1 multiplexer for signal <WriteAddr_MUX>.
+    Found 16-bit 4-to-1 multiplexer for signal <WriteData_MUX>.
+    Summary:
+	inferred  96 D-type flip-flop(s).
+	inferred  35 Multiplexer(s).
+Unit <Datapath> synthesized.
+
+
+Synthesizing Unit <cpu_top>.
+    Related source file is "/home/ise/ProFile/CPU/CPU/cpu_top.vhd".
+WARNING:Xst:646 - Signal <Debug_PC<15:4>> is assigned but never used. This unconnected signal will be trimmed during the optimization process.
+    Found 80x16-bit ROM for signal <RAM1DATA$rom0000> created at line 378.
+    Found finite state machine <FSM_1> for signal <boot_state>.
+    -----------------------------------------------------------------------
+    | States             | 7                                              |
+    | Transitions        | 12                                             |
+    | Inputs             | 5                                              |
+    | Outputs            | 10                                             |
+    | Clock              | CLK                       (rising_edge)        |
+    | Reset              | RST                       (negative)           |
+    | Reset type         | asynchronous                                   |
+    | Reset State        | idle                                           |
+    | Power Up State     | idle                                           |
+    | Encoding           | automatic                                      |
+    | Implementation     | LUT                                            |
+    -----------------------------------------------------------------------
+    Found finite state machine <FSM_2> for signal <debug_reg>.
+    -----------------------------------------------------------------------
+    | States             | 6                                              |
+    | Transitions        | 69                                             |
+    | Inputs             | 6                                              |
+    | Outputs            | 6                                              |
+    | Clock              | CLK                       (rising_edge)        |
+    | Clock enable       | debug_reg$not0000         (positive)           |
+    | Reset              | RST                       (negative)           |
+    | Reset type         | asynchronous                                   |
+    | Reset State        | 001                                            |
+    | Power Up State     | 001                                            |
+    | Encoding           | automatic                                      |
+    | Implementation     | LUT                                            |
+    -----------------------------------------------------------------------
+    Using one-hot encoding for signal <prog_num>.
+    Found 4x32-bit ROM for signal <sel$rom0000>.
+    Found 16x7-bit ROM for signal <seg$mux0000> created at line 182.
+    Found 4x7-bit ROM for signal <seg4$mux0000> created at line 182.
+    Found 16x7-bit ROM for signal <seg3$mux0000> created at line 182.
+    Found 16x7-bit ROM for signal <seg2$mux0000> created at line 182.
+    Found 16x7-bit ROM for signal <seg0$mux0000> created at line 182.
+    Found 16-bit tristate buffer for signal <RAM1DATA>.
+    Found 7-bit register for signal <boot_index>.
+    Found 7-bit adder for signal <boot_index$addsub0000> created at line 325.
+    Found 7-bit comparator less for signal <boot_state$cmp_lt0000> created at line 313.
+    Found 1-bit register for signal <clk0_debounced>.
+    Found 1-bit register for signal <clk0_debounced_d>.
+    Found 1-bit register for signal <clk0_sync1>.
+    Found 1-bit register for signal <clk0_sync2>.
+    Found 1-bit register for signal <CPU_rst>.
+    Found 19-bit up counter for signal <debounce_cnt>.
+    Found 1-bit xor2 for signal <debounce_cnt$xor0000> created at line 213.
+    Found 19-bit register for signal <key0_db_cnt>.
+    Found 19-bit adder for signal <key0_db_cnt$addsub0000> created at line 281.
+    Found 1-bit xor2 for signal <key0_db_cnt$xor0000> created at line 274.
+    Found 1-bit register for signal <key0_debounced>.
+    Found 1-bit register for signal <key0_prev>.
+    Found 1-bit register for signal <key0_sync>.
+    Found 2-bit register for signal <sel>.
+    Found 2-bit register for signal <wr_cnt>.
+    Found 2-bit adder for signal <wr_cnt$addsub0000> created at line 322.
+    Summary:
+	inferred   2 Finite State Machine(s).
+	inferred   7 ROM(s).
+	inferred   1 Counter(s).
+	inferred  38 D-type flip-flop(s).
+	inferred   3 Adder/Subtractor(s).
+	inferred   1 Comparator(s).
+	inferred  16 Tristate(s).
+Unit <cpu_top> synthesized.
+
+INFO:Xst:1767 - HDL ADVISOR - Resource sharing has identified that some arithmetic operations in this design can share the same physical resources for reduced device utilization. For improved clock frequency you may try to disable resource sharing.
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# ROMs                                                 : 7
+ 16x7-bit ROM                                          : 4
+ 4x32-bit ROM                                          : 1
+ 4x7-bit ROM                                           : 1
+ 80x16-bit ROM                                         : 1
+# Adders/Subtractors                                   : 4
+ 16-bit addsub                                         : 1
+ 19-bit adder                                          : 1
+ 2-bit adder                                           : 1
+ 7-bit adder                                           : 1
+# Counters                                             : 1
+ 19-bit up counter                                     : 1
+# Registers                                            : 40
+ 1-bit register                                        : 24
+ 16-bit register                                       : 12
+ 19-bit register                                       : 1
+ 2-bit register                                        : 2
+ 7-bit register                                        : 1
+# Comparators                                          : 1
+ 7-bit comparator less                                 : 1
+# Multiplexers                                         : 7
+ 16-bit 4-to-1 multiplexer                             : 3
+ 16-bit 8-to-1 multiplexer                             : 3
+ 3-bit 4-to-1 multiplexer                              : 1
+# Logic shifters                                       : 1
+ 16-bit shifter logical left                           : 1
+# Tristates                                            : 1
+ 16-bit tristate buffer                                : 1
+# Xors                                                 : 3
+ 1-bit xor2                                            : 2
+ 16-bit xor2                                           : 1
+
+=========================================================================
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Analyzing FSM <FSM_2> for best encoding.
+Optimizing FSM <debug_reg/FSM> on signal <debug_reg[1:3]> with sequential encoding.
+-------------------
+ State | Encoding
+-------------------
+ 001   | 000
+ 010   | 001
+ 011   | 010
+ 100   | 011
+ 101   | 100
+ 110   | 101
+-------------------
+Analyzing FSM <FSM_1> for best encoding.
+Optimizing FSM <boot_state/FSM> on signal <boot_state[1:7]> with one-hot encoding.
+-------------------------
+ State       | Encoding
+-------------------------
+ idle        | 0000001
+ wr_start    | 0000010
+ wr_wait     | 0000100
+ wr_end      | 0010000
+ select_prog | 0001000
+ mem_view    | 1000000
+ run         | 0100000
+-------------------------
+Analyzing FSM <FSM_0> for best encoding.
+Optimizing FSM <U_Controller/state/FSM> on signal <state[1:12]> with one-hot encoding.
+----------------------------
+ State      | Encoding
+----------------------------
+ s_if       | 000000000001
+ s_id       | 000000000010
+ s_ex_r     | 000000000100
+ s_ex_addiu | 000000001000
+ s_ex_mem   | 000000010000
+ s_ex_bnez  | 000000100000
+ s_ex_jr    | 000001000000
+ s_mem_rd   | 001000000000
+ s_mem_wr   | 010000000000
+ s_wb_r     | 000010000000
+ s_wb_addiu | 000100000000
+ s_wb_mem   | 100000000000
+----------------------------
+
+=========================================================================
+Advanced HDL Synthesis Report
+
+Macro Statistics
+# FSMs                                                 : 3
+# ROMs                                                 : 7
+ 16x7-bit ROM                                          : 4
+ 4x32-bit ROM                                          : 1
+ 4x7-bit ROM                                           : 1
+ 80x16-bit ROM                                         : 1
+# Adders/Subtractors                                   : 4
+ 16-bit addsub                                         : 1
+ 19-bit adder                                          : 1
+ 2-bit adder                                           : 1
+ 7-bit adder                                           : 1
+# Counters                                             : 1
+ 19-bit up counter                                     : 1
+# Registers                                            : 246
+ Flip-Flops                                            : 246
+# Comparators                                          : 1
+ 7-bit comparator less                                 : 1
+# Multiplexers                                         : 9
+ 1-bit 4-to-1 multiplexer                              : 3
+ 16-bit 4-to-1 multiplexer                             : 3
+ 16-bit 8-to-1 multiplexer                             : 3
+# Logic shifters                                       : 1
+ 16-bit shifter logical left                           : 1
+# Xors                                                 : 3
+ 1-bit xor2                                            : 2
+ 16-bit xor2                                           : 1
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+
+Optimizing unit <cpu_top> ...
+
+Optimizing unit <Controller> ...
+
+Optimizing unit <ALU> ...
+
+Optimizing unit <RegFile> ...
+
+Optimizing unit <Datapath> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+Found area constraint ratio of 100 (+ 5) on block cpu_top, actual ratio is 5.
+FlipFlop U_Controller/state_FSM_FFd12 has been replicated 1 time(s)
+
+Final Macro Processing ...
+
+Processing Unit <cpu_top> :
+	Found 2-bit shift register for signal <clk0_sync2>.
+Unit <cpu_top> processed.
+
+=========================================================================
+Final Register Report
+
+Macro Statistics
+# Registers                                            : 286
+ Flip-Flops                                            : 286
+# Shift Registers                                      : 1
+ 2-bit shift register                                  : 1
+
+=========================================================================
+
+=========================================================================
+*                           Partition Report                            *
+=========================================================================
+
+Partition Implementation Status
+-------------------------------
+
+  No Partitions were found in this design.
+
+-------------------------------
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : cpu_top.ngr
+Top Level Output File Name         : cpu_top
+Output Format                      : NGC
+Optimization Goal                  : Speed
+Keep Hierarchy                     : No
+
+Design Statistics
+# IOs                              : 90
+
+Cell Usage :
+# BELS                             : 1190
+#      GND                         : 1
+#      INV                         : 3
+#      LUT1                        : 36
+#      LUT2                        : 75
+#      LUT2_D                      : 1
+#      LUT2_L                      : 1
+#      LUT3                        : 302
+#      LUT3_D                      : 3
+#      LUT3_L                      : 6
+#      LUT4                        : 404
+#      LUT4_D                      : 24
+#      LUT4_L                      : 22
+#      MUXCY                       : 61
+#      MUXF5                       : 147
+#      MUXF6                       : 49
+#      VCC                         : 1
+#      XORCY                       : 54
+# FlipFlops/Latches                : 287
+#      FD                          : 2
+#      FDC                         : 109
+#      FDCE                        : 133
+#      FDCPE                       : 16
+#      FDE                         : 1
+#      FDP                         : 6
+#      FDPE                        : 1
+#      FDR                         : 19
+# Shift Registers                  : 1
+#      SRL16                       : 1
+# Clock Buffers                    : 2
+#      BUFG                        : 1
+#      BUFGP                       : 1
+# IO Buffers                       : 89
+#      IBUF                        : 22
+#      IOBUF                       : 16
+#      OBUF                        : 51
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 3s1200efg320-4 
+
+ Number of Slices:                      471  out of   8672     5%  
+ Number of Slice Flip Flops:            287  out of  17344     1%  
+ Number of 4 input LUTs:                878  out of  17344     5%  
+    Number used as logic:               877
+    Number used as Shift registers:       1
+ Number of IOs:                          90
+ Number of bonded IOBs:                  90  out of    250    36%  
+ Number of GCLKs:                         2  out of     24     8%  
+
+---------------------------
+Partition Resource Summary:
+---------------------------
+
+  No Partitions were found in this design.
+
+---------------------------
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+--------------------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)                | Load  |
+-----------------------------------+--------------------------------------+-------+
+CLK                                | BUFGP                                | 67    |
+cpu_clk_gated1(cpu_clk_gated1:O)   | BUFG(*)(U_Controller/state_FSM_FFd11)| 221   |
+-----------------------------------+--------------------------------------+-------+
+(*) This 1 clock signal(s) are generated by combinatorial logic,
+and XST is not able to identify which are the primary clock signals.
+Please use the CLOCK_SIGNAL constraint to specify the clock signal(s) generated by combinatorial logic.
+
+Asynchronous Control Signals Information:
+----------------------------------------
+---------------------------------------------------+----------------------------------+-------+
+Control Signal                                     | Buffer(FF name)                  | Load  |
+---------------------------------------------------+----------------------------------+-------+
+CPU_rst(CPU_rst:Q)                                 | NONE(U_Controller/state_FSM_FFd1)| 219   |
+RST_inv(RST_inv1_INV_0:O)                          | NONE(CPU_rst)                    | 44    |
+BootAddr<0>(XST_GND:G)                             | NONE(U_Datapath/PC_0)            | 14    |
+U_Datapath/PC_5_and0000(U_Datapath/PC_5_and00001:O)| NONE(U_Datapath/PC_5)            | 1     |
+U_Datapath/PC_5_and0001(U_Datapath/PC_5_and00011:O)| NONE(U_Datapath/PC_5)            | 1     |
+U_Datapath/PC_6_and0000(U_Datapath/PC_6_and00001:O)| NONE(U_Datapath/PC_6)            | 1     |
+U_Datapath/PC_6_and0001(U_Datapath/PC_6_and00011:O)| NONE(U_Datapath/PC_6)            | 1     |
+---------------------------------------------------+----------------------------------+-------+
+
+Timing Summary:
+---------------
+Speed Grade: -4
+
+   Minimum period: 11.314ns (Maximum Frequency: 88.386MHz)
+   Minimum input arrival time before clock: 4.104ns
+   Maximum output required time after clock: 10.569ns
+   Maximum combinational path delay: 8.877ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'CLK'
+  Clock period: 6.619ns (frequency: 151.087MHz)
+  Total number of paths / destination ports: 1384 / 88
+-------------------------------------------------------------------------
+Delay:               6.619ns (Levels of Logic = 4)
+  Source:            boot_index_0 (FF)
+  Destination:       boot_index_6 (FF)
+  Source Clock:      CLK rising
+  Destination Clock: CLK rising
+
+  Data Path: boot_index_0 to boot_index_6
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q             43   0.591   1.441  boot_index_0 (boot_index_0)
+     LUT2:I0->O            2   0.704   0.482  Mrom_RAM1DATA_rom00003211 (N33)
+     LUT4:I2->O            2   0.704   0.526  Madd_boot_index_addsub0000_cy<4>11 (Madd_boot_index_addsub0000_cy<4>)
+     LUT2:I1->O            1   0.704   0.455  boot_index_mux0000<0>_SW0 (N46)
+     LUT4:I2->O            1   0.704   0.000  boot_index_mux0000<0> (boot_index_mux0000<0>)
+     FDC:D                     0.308          boot_index_6
+    ----------------------------------------
+    Total                      6.619ns (3.715ns logic, 2.904ns route)
+                                       (56.1% logic, 43.9% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'cpu_clk_gated1'
+  Clock period: 11.314ns (frequency: 88.386MHz)
+  Total number of paths / destination ports: 23713 / 333
+-------------------------------------------------------------------------
+Delay:               11.314ns (Levels of Logic = 8)
+  Source:            U_Controller/state_FSM_FFd11 (FF)
+  Destination:       U_Datapath/PC_13 (FF)
+  Source Clock:      cpu_clk_gated1 rising
+  Destination Clock: cpu_clk_gated1 rising
+
+  Data Path: U_Controller/state_FSM_FFd11 to U_Datapath/PC_13
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q             14   0.591   1.079  U_Controller/state_FSM_FFd11 (U_Controller/state_FSM_FFd11)
+     LUT3:I1->O           25   0.704   1.295  U_Controller/state_FSM_Out91 (ALUSrcB<1>)
+     LUT3:I2->O            5   0.704   0.637  U_Datapath/Mmux_ALU_B_MUX18_SW0 (N1511)
+     LUT4:I3->O            4   0.704   0.666  U_Datapath/Mmux_ALU_B_MUX18 (U_Datapath/ALU_B_MUX<5>)
+     LUT4:I1->O            1   0.704   0.424  U_Datapath/U_ALU/Mmux_temp_result1028 (U_Datapath/U_ALU/Mmux_temp_result1028)
+     LUT4:I3->O            1   0.704   0.000  U_Datapath/U_ALU/Mmux_temp_result1067_F (N312)
+     MUXF5:I0->O           3   0.321   0.531  U_Datapath/U_ALU/Mmux_temp_result1067 (U_Datapath/U_ALU/Mmux_temp_result1067)
+     MUXF5:S->O            1   0.739   0.499  U_Datapath/U_ALU/Mmux_temp_result10130_SW0 (N264)
+     LUT3:I1->O            1   0.704   0.000  U_Datapath/PC_Next<13> (U_Datapath/PC_Next<13>)
+     FDCPE:D                   0.308          U_Datapath/PC_13
+    ----------------------------------------
+    Total                     11.314ns (6.183ns logic, 5.131ns route)
+                                       (54.6% logic, 45.4% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'CLK'
+  Total number of paths / destination ports: 31 / 26
+-------------------------------------------------------------------------
+Offset:              4.104ns (Levels of Logic = 2)
+  Source:            KEY0 (PAD)
+  Destination:       key0_debounced (FF)
+  Destination Clock: CLK rising
+
+  Data Path: KEY0 to key0_debounced
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O            21   1.218   1.207  KEY0_IBUF (KEY0_IBUF)
+     LUT3:I1->O            1   0.704   0.420  key0_debounced_not00011 (key0_debounced_not0001)
+     FDPE:CE                   0.555          key0_debounced
+    ----------------------------------------
+    Total                      4.104ns (2.477ns logic, 1.627ns route)
+                                       (60.4% logic, 39.6% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'cpu_clk_gated1'
+  Total number of paths / destination ports: 32 / 32
+-------------------------------------------------------------------------
+Offset:              2.057ns (Levels of Logic = 1)
+  Source:            RAM1DATA<15> (PAD)
+  Destination:       U_Datapath/IR_15 (FF)
+  Destination Clock: cpu_clk_gated1 rising
+
+  Data Path: RAM1DATA<15> to U_Datapath/IR_15
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IOBUF:IO->O           3   1.218   0.531  RAM1DATA_15_IOBUF (N165)
+     FDC:D                     0.308          U_Datapath/MDR_15
+    ----------------------------------------
+    Total                      2.057ns (1.526ns logic, 0.531ns route)
+                                       (74.2% logic, 25.8% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'CLK'
+  Total number of paths / destination ports: 724 / 65
+-------------------------------------------------------------------------
+Offset:              10.502ns (Levels of Logic = 6)
+  Source:            boot_index_0 (FF)
+  Destination:       RAM1DATA<5> (PAD)
+  Source Clock:      CLK rising
+
+  Data Path: boot_index_0 to RAM1DATA<5>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q             43   0.591   1.441  boot_index_0 (boot_index_0)
+     LUT4:I0->O            4   0.704   0.622  Mrom_RAM1DATA_rom0000181 (Mrom_RAM1DATA_rom000018)
+     LUT3:I2->O            1   0.704   0.000  Mrom_RAM1DATA_rom0000261_7 (Mrom_RAM1DATA_rom0000261_7)
+     MUXF5:I0->O           1   0.321   0.595  Mrom_RAM1DATA_rom0000261_5_f5 (Mrom_RAM1DATA_rom0000261_5_f5)
+     LUT2:I0->O            1   0.704   0.424  RAM1DATA_mux0000<5>53_SW0 (N372)
+     LUT4:I3->O            1   0.704   0.420  RAM1DATA_mux0000<5>53 (RAM1DATA_5_IOBUF)
+     IOBUF:I->IO               3.272          RAM1DATA_5_IOBUF (RAM1DATA<5>)
+    ----------------------------------------
+    Total                     10.502ns (7.000ns logic, 3.502ns route)
+                                       (66.7% logic, 33.3% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'cpu_clk_gated1'
+  Total number of paths / destination ports: 393 / 64
+-------------------------------------------------------------------------
+Offset:              10.569ns (Levels of Logic = 6)
+  Source:            U_Controller/state_FSM_FFd6 (FF)
+  Destination:       stateCnt<3> (PAD)
+  Source Clock:      cpu_clk_gated1 rising
+
+  Data Path: U_Controller/state_FSM_FFd6 to stateCnt<3>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q             37   0.591   1.343  U_Controller/state_FSM_FFd6 (U_Controller/state_FSM_FFd6)
+     LUT3:I1->O            1   0.704   0.424  U_Controller/state_FSM_Out15_SW0 (N74)
+     LUT4:I3->O            7   0.704   0.883  U_Controller/state_FSM_Out15 (StateOut<0>)
+     LUT4:I0->O            1   0.704   0.499  stateCnt<3>182_SW0 (N350)
+     LUT3:I1->O            1   0.704   0.000  stateCnt<3>1128_F (N446)
+     MUXF5:I0->O           1   0.321   0.420  stateCnt<3>1128 (stateCnt_3_OBUF)
+     OBUF:I->O                 3.272          stateCnt_3_OBUF (stateCnt<3>)
+    ----------------------------------------
+    Total                     10.569ns (7.000ns logic, 3.569ns route)
+                                       (66.2% logic, 33.8% route)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 92 / 46
+-------------------------------------------------------------------------
+Delay:               8.877ns (Levels of Logic = 5)
+  Source:            SW<4> (PAD)
+  Destination:       stateCnt<4> (PAD)
+
+  Data Path: SW<4> to stateCnt<4>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O             8   1.218   0.932  SW_4_IBUF (SW_4_IBUF)
+     LUT4:I0->O            1   0.704   0.499  stateCnt<4>22 (stateCnt<4>22)
+     LUT3:I1->O            1   0.704   0.424  stateCnt<4>39 (stateCnt<4>39)
+     LUT4:I3->O            1   0.704   0.420  stateCnt<4>84 (stateCnt_4_OBUF)
+     OBUF:I->O                 3.272          stateCnt_4_OBUF (stateCnt<4>)
+    ----------------------------------------
+    Total                      8.877ns (6.602ns logic, 2.275ns route)
+                                       (74.4% logic, 25.6% route)
+
+=========================================================================
+
+
+Total REAL time to Xst completion: 7.00 secs
+Total CPU time to Xst completion: 1.52 secs
+ 
+--> 
+
+
+Total memory usage is 633872 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :    3 (   0 filtered)
+Number of infos    :    9 (   0 filtered)
+

@@ -1,0 +1,6 @@
+vhdl work "RegFile.vhd"
+vhdl work "ALU.vhd"
+vhdl work "Datapath.vhd"
+vhdl work "controller.vhd"
+vhdl work "cpu_top.vhd"
+vhdl work "tb_cpu.vhd"

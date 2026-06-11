@@ -1,0 +1,38 @@
+V3 25
+FL /home/ise/ProFile/Controller/Controller/controller.vhd 2026/06/03.12:26:01 P.20131013
+FL /home/ise/ProFile/CPU/CPU/ALU.vhd 2026/06/10.10:52:54 P.20131013
+EN work/ALU 1781173781 FL /home/ise/ProFile/CPU/CPU/ALU.vhd PB ieee/std_logic_1164 1381692176 \
+      PB ieee/std_logic_arith 1381692177 PB ieee/STD_LOGIC_UNSIGNED 1381692179
+AR work/ALU/Behavioral 1781173782 \
+      FL /home/ise/ProFile/CPU/CPU/ALU.vhd EN work/ALU 1781173781
+FL /home/ise/ProFile/CPU/CPU/controller.vhd 2026/06/10.15:54:59 P.20131013
+EN work/controller 1781173787 FL /home/ise/ProFile/CPU/CPU/controller.vhd \
+      PB ieee/std_logic_1164 1381692176
+AR work/controller/Behavioral 1781173788 \
+      FL /home/ise/ProFile/CPU/CPU/controller.vhd EN work/controller 1781173787
+FL /home/ise/ProFile/CPU/CPU/cpu_top.vhd 2026/06/11.10:29:30 P.20131013
+EN work/cpu_top 1781173789 FL /home/ise/ProFile/CPU/CPU/cpu_top.vhd \
+      PB ieee/std_logic_1164 1381692176 PB ieee/std_logic_arith 1381692177 \
+      PB ieee/STD_LOGIC_UNSIGNED 1381692179
+AR work/cpu_top/Behavioral 1781173790 \
+      FL /home/ise/ProFile/CPU/CPU/cpu_top.vhd EN work/cpu_top 1781173789 \
+      CP Datapath CP Controller
+FL /home/ise/ProFile/CPU/CPU/Datapath.vhd 2026/06/10.17:58:26 P.20131013
+EN work/Datapath 1781173785 FL /home/ise/ProFile/CPU/CPU/Datapath.vhd \
+      PB ieee/std_logic_1164 1381692176 PB ieee/std_logic_arith 1381692177 \
+      PB ieee/STD_LOGIC_UNSIGNED 1381692179
+AR work/Datapath/Behavioral 1781173786 \
+      FL /home/ise/ProFile/CPU/CPU/Datapath.vhd EN work/Datapath 1781173785 CP ALU \
+      CP RegFile
+FL /home/ise/ProFile/CPU/CPU/RegFile.vhd 2026/06/10.17:45:22 P.20131013
+EN work/RegFile 1781173783 FL /home/ise/ProFile/CPU/CPU/RegFile.vhd \
+      PB ieee/std_logic_1164 1381692176 PB ieee/std_logic_arith 1381692177 \
+      PB ieee/STD_LOGIC_UNSIGNED 1381692179
+AR work/RegFile/Behavioral 1781173784 \
+      FL /home/ise/ProFile/CPU/CPU/RegFile.vhd EN work/RegFile 1781173783
+FL /home/ise/ProFile/CPU/CPU/tb_cpu.vhd 2026/06/09.16:41:22 P.20131013
+EN work/tb_cpu 0 FL /home/ise/ProFile/CPU/CPU/tb_cpu.vhd PB ieee/std_logic_1164 1381692176 \
+      PB ieee/std_logic_arith 1381692177 PB ieee/STD_LOGIC_UNSIGNED 1381692179
+AR work/tb_cpu/behavior 0 \
+      FL /home/ise/ProFile/CPU/CPU/tb_cpu.vhd EN work/tb_cpu 0 CP cpu_top
+FL D:/xilinxlse/Controller/controller.vhd 2026/06/02.19:05:58 P.20131013

@@ -1,0 +1,240 @@
+--------------------------------------------------------------------------------
+Release 14.7 Trace  (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/unwrapped/trce -intstyle ise -v 3 -s 4 -n
+3 -fastpaths -xml cpu_top.twx cpu_top.ncd -o cpu_top.twr cpu_top.pcf -ucf
+cpu_top.ucf
+
+Design file:              cpu_top.ncd
+Physical constraint file: cpu_top.pcf
+Device,package,speed:     xc3s1200e,fg320,-4 (PRODUCTION 1.27 2013-10-13)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+INFO:Timing:3390 - This architecture does not support a default System Jitter 
+   value, please add SYSTEM_JITTER constraint to the UCF to modify the Clock 
+   Uncertainty calculation.
+INFO:Timing:3389 - This architecture does not support 'Discrete Jitter' and 
+   'Phase Error' calculations, these terms will be zero in the Clock 
+   Uncertainty calculation.  Please make appropriate modification to 
+   SYSTEM_JITTER to account for the unsupported Discrete Jitter and Phase 
+   Error.
+
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Setup/Hold to clock CLK
+------------+------------+------------+------------------+--------+
+            |Max Setup to|Max Hold to |                  | Clock  |
+Source      | clk (edge) | clk (edge) |Internal Clock(s) | Phase  |
+------------+------------+------------+------------------+--------+
+KEY0        |    1.948(R)|    1.065(R)|CLK_BUFGP         |   0.000|
+KEY1        |    1.703(R)|    0.825(R)|CLK_BUFGP         |   0.000|
+KEY2        |    1.731(R)|    0.645(R)|CLK_BUFGP         |   0.000|
+KEY3        |    1.854(R)|   -0.002(R)|CLK_BUFGP         |   0.000|
+clk0        |    1.356(R)|    0.472(R)|CLK_BUFGP         |   0.000|
+------------+------------+------------+------------------+--------+
+
+Clock CLK to Pad
+------------+------------+------------------+--------+
+            | clk (edge) |                  | Clock  |
+Destination |   to PAD   |Internal Clock(s) | Phase  |
+------------+------------+------------------+--------+
+RAM1ADDR<0> |   14.804(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<1> |   15.201(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<2> |   14.981(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<3> |   15.961(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<4> |   14.735(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<5> |   13.751(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<6> |   13.948(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<7> |   11.816(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<8> |   12.590(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<9> |   12.721(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<10>|   13.066(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<11>|   12.550(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<12>|   12.599(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<13>|   12.509(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<14>|   12.313(R)|CLK_BUFGP         |   0.000|
+RAM1ADDR<15>|   12.225(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<0> |   16.570(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<1> |   16.766(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<2> |   14.701(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<3> |   15.713(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<4> |   17.152(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<5> |   18.245(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<6> |   17.600(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<7> |   16.831(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<8> |   16.495(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<9> |   15.189(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<10>|   12.813(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<11>|   13.833(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<12>|   15.749(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<13>|   14.517(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<14>|   14.127(R)|CLK_BUFGP         |   0.000|
+RAM1DATA<15>|   14.744(R)|CLK_BUFGP         |   0.000|
+RAM1_EN     |    8.817(R)|CLK_BUFGP         |   0.000|
+RAM1_OE     |   11.481(R)|CLK_BUFGP         |   0.000|
+RAM1_RW     |   11.501(R)|CLK_BUFGP         |   0.000|
+light<0>    |   17.198(R)|CLK_BUFGP         |   0.000|
+light<1>    |   17.168(R)|CLK_BUFGP         |   0.000|
+light<2>    |   17.643(R)|CLK_BUFGP         |   0.000|
+light<3>    |   18.116(R)|CLK_BUFGP         |   0.000|
+light<4>    |   17.032(R)|CLK_BUFGP         |   0.000|
+light<5>    |   17.694(R)|CLK_BUFGP         |   0.000|
+light<6>    |   16.342(R)|CLK_BUFGP         |   0.000|
+light<7>    |   17.912(R)|CLK_BUFGP         |   0.000|
+light<8>    |   16.710(R)|CLK_BUFGP         |   0.000|
+light<9>    |   17.913(R)|CLK_BUFGP         |   0.000|
+light<10>   |   16.617(R)|CLK_BUFGP         |   0.000|
+light<11>   |   17.125(R)|CLK_BUFGP         |   0.000|
+light<12>   |   18.258(R)|CLK_BUFGP         |   0.000|
+light<13>   |   16.940(R)|CLK_BUFGP         |   0.000|
+light<14>   |   19.464(R)|CLK_BUFGP         |   0.000|
+light<15>   |   16.394(R)|CLK_BUFGP         |   0.000|
+showCnt<0>  |   16.570(R)|CLK_BUFGP         |   0.000|
+showCnt<1>  |   13.450(R)|CLK_BUFGP         |   0.000|
+showCnt<2>  |   16.944(R)|CLK_BUFGP         |   0.000|
+showCnt<3>  |   15.423(R)|CLK_BUFGP         |   0.000|
+showCnt<4>  |   14.378(R)|CLK_BUFGP         |   0.000|
+showCnt<5>  |   16.075(R)|CLK_BUFGP         |   0.000|
+showCnt<6>  |   15.181(R)|CLK_BUFGP         |   0.000|
+stateCnt<0> |   17.231(R)|CLK_BUFGP         |   0.000|
+stateCnt<1> |   13.993(R)|CLK_BUFGP         |   0.000|
+stateCnt<2> |   17.531(R)|CLK_BUFGP         |   0.000|
+stateCnt<3> |   16.561(R)|CLK_BUFGP         |   0.000|
+stateCnt<4> |   17.699(R)|CLK_BUFGP         |   0.000|
+stateCnt<5> |   14.257(R)|CLK_BUFGP         |   0.000|
+stateCnt<6> |   16.218(R)|CLK_BUFGP         |   0.000|
+------------+------------+------------------+--------+
+
+Clock to Setup on destination clock CLK
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+CLK            |    6.114|         |         |         |
+---------------+---------+---------+---------+---------+
+
+Pad to Pad
+---------------+---------------+---------+
+Source Pad     |Destination Pad|  Delay  |
+---------------+---------------+---------+
+RAM1DATA<0>    |light<0>       |    9.121|
+RAM1DATA<1>    |light<1>       |    9.118|
+RAM1DATA<2>    |light<2>       |    9.336|
+RAM1DATA<3>    |light<3>       |   10.080|
+RAM1DATA<4>    |light<4>       |    9.830|
+RAM1DATA<5>    |light<5>       |    9.346|
+RAM1DATA<6>    |light<6>       |    9.554|
+RAM1DATA<7>    |light<7>       |    9.696|
+RAM1DATA<8>    |light<8>       |    9.727|
+RAM1DATA<9>    |light<9>       |    9.503|
+RAM1DATA<10>   |light<10>      |    9.599|
+RAM1DATA<11>   |light<11>      |    9.031|
+RAM1DATA<12>   |light<12>      |    9.459|
+RAM1DATA<13>   |light<13>      |    8.598|
+RAM1DATA<14>   |light<14>      |    9.927|
+RAM1DATA<15>   |light<15>      |   10.054|
+SW<0>          |RAM1ADDR<0>    |   13.544|
+SW<0>          |showCnt<0>     |   12.595|
+SW<0>          |showCnt<1>     |   11.254|
+SW<0>          |showCnt<2>     |   12.961|
+SW<0>          |showCnt<3>     |   11.704|
+SW<0>          |showCnt<4>     |   12.755|
+SW<0>          |showCnt<5>     |   13.873|
+SW<0>          |showCnt<6>     |   12.562|
+SW<1>          |RAM1ADDR<1>    |   15.524|
+SW<1>          |showCnt<0>     |   12.800|
+SW<1>          |showCnt<1>     |   11.092|
+SW<1>          |showCnt<2>     |   12.756|
+SW<1>          |showCnt<3>     |   12.200|
+SW<1>          |showCnt<4>     |   12.515|
+SW<1>          |showCnt<5>     |   13.353|
+SW<1>          |showCnt<6>     |   12.727|
+SW<2>          |RAM1ADDR<2>    |   14.384|
+SW<2>          |showCnt<0>     |   12.465|
+SW<2>          |showCnt<1>     |   11.198|
+SW<2>          |showCnt<2>     |   12.753|
+SW<2>          |showCnt<3>     |   12.020|
+SW<2>          |showCnt<4>     |   12.552|
+SW<2>          |showCnt<5>     |   12.617|
+SW<2>          |showCnt<6>     |   12.427|
+SW<3>          |RAM1ADDR<3>    |   15.005|
+SW<3>          |showCnt<0>     |   12.725|
+SW<3>          |showCnt<1>     |   11.656|
+SW<3>          |showCnt<2>     |   13.156|
+SW<3>          |showCnt<3>     |   12.496|
+SW<3>          |showCnt<4>     |   12.890|
+SW<3>          |showCnt<5>     |   13.757|
+SW<3>          |showCnt<6>     |   12.627|
+SW<4>          |RAM1ADDR<4>    |   13.738|
+SW<4>          |stateCnt<0>    |   14.276|
+SW<4>          |stateCnt<1>    |   13.053|
+SW<4>          |stateCnt<2>    |   13.299|
+SW<4>          |stateCnt<3>    |   13.380|
+SW<4>          |stateCnt<4>    |   13.823|
+SW<4>          |stateCnt<5>    |   12.589|
+SW<4>          |stateCnt<6>    |   12.936|
+SW<5>          |RAM1ADDR<5>    |   15.038|
+SW<5>          |stateCnt<0>    |   13.710|
+SW<5>          |stateCnt<1>    |   12.444|
+SW<5>          |stateCnt<2>    |   13.107|
+SW<5>          |stateCnt<3>    |   13.476|
+SW<5>          |stateCnt<4>    |   13.914|
+SW<5>          |stateCnt<5>    |   11.945|
+SW<5>          |stateCnt<6>    |   12.979|
+SW<6>          |RAM1ADDR<6>    |   13.912|
+SW<6>          |stateCnt<0>    |   14.094|
+SW<6>          |stateCnt<1>    |   12.855|
+SW<6>          |stateCnt<2>    |   13.085|
+SW<6>          |stateCnt<3>    |   12.688|
+SW<6>          |stateCnt<4>    |   13.091|
+SW<6>          |stateCnt<5>    |   12.396|
+SW<6>          |stateCnt<6>    |   13.189|
+SW<7>          |RAM1ADDR<7>    |   12.040|
+SW<7>          |stateCnt<0>    |   13.961|
+SW<7>          |stateCnt<1>    |   12.374|
+SW<7>          |stateCnt<2>    |   12.538|
+SW<7>          |stateCnt<3>    |   12.445|
+SW<7>          |stateCnt<4>    |   12.823|
+SW<7>          |stateCnt<5>    |   11.850|
+SW<7>          |stateCnt<6>    |   12.388|
+SW<8>          |RAM1ADDR<8>    |   11.821|
+SW<9>          |RAM1ADDR<9>    |   11.274|
+SW<10>         |RAM1ADDR<10>   |   10.886|
+SW<11>         |RAM1ADDR<11>   |   10.192|
+SW<12>         |RAM1ADDR<12>   |    9.940|
+SW<13>         |RAM1ADDR<13>   |    9.955|
+SW<14>         |RAM1ADDR<14>   |    8.668|
+SW<15>         |RAM1ADDR<15>   |    9.267|
+---------------+---------------+---------+
+
+
+Analysis completed Thu Jun 11 10:30:26 2026 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 369 MB
+
+
+

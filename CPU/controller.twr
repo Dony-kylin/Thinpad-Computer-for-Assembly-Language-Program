@@ -1,0 +1,204 @@
+--------------------------------------------------------------------------------
+Release 14.7 Trace  (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/unwrapped/trce -intstyle ise -v 3 -s 4 -n
+3 -fastpaths -xml controller.twx controller.ncd -o controller.twr
+controller.pcf -ucf controller.ucf
+
+Design file:              controller.ncd
+Physical constraint file: controller.pcf
+Device,package,speed:     xc3s1200e,fg320,-4 (PRODUCTION 1.27 2013-10-13)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+INFO:Timing:3390 - This architecture does not support a default System Jitter 
+   value, please add SYSTEM_JITTER constraint to the UCF to modify the Clock 
+   Uncertainty calculation.
+INFO:Timing:3389 - This architecture does not support 'Discrete Jitter' and 
+   'Phase Error' calculations, these terms will be zero in the Clock 
+   Uncertainty calculation.  Please make appropriate modification to 
+   SYSTEM_JITTER to account for the unsupported Discrete Jitter and Phase 
+   Error.
+
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Setup/Hold to clock CLK
+----------------+------------+------------+------------------+--------+
+                |Max Setup to|Max Hold to |                  | Clock  |
+Source          | clk (edge) | clk (edge) |Internal Clock(s) | Phase  |
+----------------+------------+------------+------------------+--------+
+instructions<0> |    8.777(R)|   -4.404(R)|CLK_BUFGP         |   0.000|
+instructions<1> |    6.511(R)|   -3.748(R)|CLK_BUFGP         |   0.000|
+instructions<2> |    5.713(R)|   -3.109(R)|CLK_BUFGP         |   0.000|
+instructions<3> |    5.909(R)|   -3.267(R)|CLK_BUFGP         |   0.000|
+instructions<4> |    8.268(R)|   -5.154(R)|CLK_BUFGP         |   0.000|
+instructions<11>|   10.013(R)|   -1.996(R)|CLK_BUFGP         |   0.000|
+instructions<12>|    4.947(R)|   -1.257(R)|CLK_BUFGP         |   0.000|
+instructions<13>|    4.398(R)|   -0.913(R)|CLK_BUFGP         |   0.000|
+instructions<14>|    3.034(R)|   -0.968(R)|CLK_BUFGP         |   0.000|
+instructions<15>|    2.432(R)|   -0.190(R)|CLK_BUFGP         |   0.000|
+----------------+------------+------------+------------------+--------+
+
+Setup/Hold to clock clk0
+------------+------------+------------+------------------+--------+
+            |Max Setup to|Max Hold to |                  | Clock  |
+Source      | clk (edge) | clk (edge) |Internal Clock(s) | Phase  |
+------------+------------+------------+------------------+--------+
+bZero_ctrl  |    0.745(R)|    0.655(R)|clk0_BUFGP        |   0.000|
+showCtrl    |    2.024(R)|   -0.385(R)|clk0_BUFGP        |   0.000|
+------------+------------+------------+------------------+--------+
+
+Clock CLK to Pad
+------------+------------+------------------+--------+
+            | clk (edge) |                  | Clock  |
+Destination |   to PAD   |Internal Clock(s) | Phase  |
+------------+------------+------------------+--------+
+light<2>    |   13.618(R)|CLK_BUFGP         |   0.000|
+light<6>    |   13.325(R)|CLK_BUFGP         |   0.000|
+light<7>    |   14.549(R)|CLK_BUFGP         |   0.000|
+light<10>   |   13.357(R)|CLK_BUFGP         |   0.000|
+light<11>   |   15.032(R)|CLK_BUFGP         |   0.000|
+light<13>   |   13.464(R)|CLK_BUFGP         |   0.000|
+light<14>   |   14.037(R)|CLK_BUFGP         |   0.000|
+light<15>   |   13.995(R)|CLK_BUFGP         |   0.000|
+stateCnt<0> |    9.886(R)|CLK_BUFGP         |   0.000|
+stateCnt<2> |   13.623(R)|CLK_BUFGP         |   0.000|
+stateCnt<3> |    9.857(R)|CLK_BUFGP         |   0.000|
+stateCnt<4> |   13.080(R)|CLK_BUFGP         |   0.000|
+stateCnt<5> |   10.998(R)|CLK_BUFGP         |   0.000|
+stateCnt<6> |   13.043(R)|CLK_BUFGP         |   0.000|
+------------+------------+------------------+--------+
+
+Clock clk0 to Pad
+------------+------------+------------------+--------+
+            | clk (edge) |                  | Clock  |
+Destination |   to PAD   |Internal Clock(s) | Phase  |
+------------+------------+------------------+--------+
+light<0>    |    9.548(R)|clk0_BUFGP        |   0.000|
+light<2>    |   12.847(R)|clk0_BUFGP        |   0.000|
+light<6>    |   12.304(R)|clk0_BUFGP        |   0.000|
+light<7>    |   12.771(R)|clk0_BUFGP        |   0.000|
+light<10>   |   12.933(R)|clk0_BUFGP        |   0.000|
+light<11>   |   12.772(R)|clk0_BUFGP        |   0.000|
+light<13>   |   14.861(R)|clk0_BUFGP        |   0.000|
+light<14>   |   13.794(R)|clk0_BUFGP        |   0.000|
+light<15>   |   18.979(R)|clk0_BUFGP        |   0.000|
+showCnt<0>  |   10.914(R)|clk0_BUFGP        |   0.000|
+showCnt<2>  |   14.538(R)|clk0_BUFGP        |   0.000|
+showCnt<3>  |   11.592(R)|clk0_BUFGP        |   0.000|
+showCnt<4>  |    9.936(R)|clk0_BUFGP        |   0.000|
+showCnt<5>  |   10.230(R)|clk0_BUFGP        |   0.000|
+showCnt<6>  |    9.031(R)|clk0_BUFGP        |   0.000|
+------------+------------+------------------+--------+
+
+Clock to Setup on destination clock CLK
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+CLK            |    4.370|         |         |         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock clk0
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+clk0           |    5.474|         |         |         |
+---------------+---------+---------+---------+---------+
+
+Pad to Pad
+----------------+---------------+---------+
+Source Pad      |Destination Pad|  Delay  |
+----------------+---------------+---------+
+instructions<0> |light<10>      |   12.548|
+instructions<0> |light<11>      |   19.845|
+instructions<0> |light<13>      |   16.613|
+instructions<0> |light<14>      |   10.465|
+instructions<0> |light<15>      |   15.403|
+instructions<1> |light<11>      |   17.579|
+instructions<1> |light<13>      |   14.347|
+instructions<1> |light<14>      |    9.989|
+instructions<1> |light<15>      |   15.741|
+instructions<2> |light<11>      |   16.781|
+instructions<2> |light<13>      |   13.549|
+instructions<2> |light<15>      |   14.981|
+instructions<3> |light<11>      |   16.977|
+instructions<3> |light<13>      |   13.745|
+instructions<3> |light<15>      |   15.950|
+instructions<4> |light<11>      |   19.336|
+instructions<4> |light<13>      |   16.104|
+instructions<4> |light<15>      |   14.894|
+instructions<5> |light<11>      |   15.132|
+instructions<5> |light<15>      |   14.209|
+instructions<6> |light<11>      |   15.589|
+instructions<6> |light<15>      |   14.666|
+instructions<7> |light<11>      |   15.955|
+instructions<7> |light<15>      |   15.032|
+instructions<11>|light<2>       |   13.667|
+instructions<11>|light<7>       |   15.483|
+instructions<11>|light<10>      |   13.190|
+instructions<11>|light<11>      |   21.081|
+instructions<11>|light<13>      |   17.849|
+instructions<11>|light<14>      |   13.880|
+instructions<11>|light<15>      |   16.639|
+instructions<12>|light<2>       |   12.723|
+instructions<12>|light<7>       |   14.559|
+instructions<12>|light<10>      |   15.056|
+instructions<12>|light<11>      |   14.927|
+instructions<12>|light<13>      |   12.521|
+instructions<12>|light<14>      |   14.012|
+instructions<12>|light<15>      |   14.918|
+instructions<13>|light<2>       |   11.753|
+instructions<13>|light<7>       |   14.129|
+instructions<13>|light<10>      |   13.435|
+instructions<13>|light<11>      |   14.497|
+instructions<13>|light<13>      |   11.468|
+instructions<13>|light<14>      |   13.499|
+instructions<13>|light<15>      |   14.488|
+instructions<14>|light<2>       |   12.657|
+instructions<14>|light<7>       |   13.070|
+instructions<14>|light<10>      |   13.743|
+instructions<14>|light<11>      |   15.284|
+instructions<14>|light<13>      |   11.454|
+instructions<14>|light<14>      |   12.156|
+instructions<14>|light<15>      |   13.817|
+instructions<15>|light<2>       |   12.458|
+instructions<15>|light<7>       |   14.060|
+instructions<15>|light<10>      |   12.675|
+instructions<15>|light<11>      |   15.280|
+instructions<15>|light<13>      |   12.767|
+instructions<15>|light<14>      |   12.846|
+instructions<15>|light<15>      |   15.150|
+----------------+---------------+---------+
+
+
+Analysis completed Tue Jun  9 15:29:05 2026 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 361 MB
+
+
+

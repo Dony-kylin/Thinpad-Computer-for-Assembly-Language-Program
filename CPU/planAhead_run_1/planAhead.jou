@@ -1,0 +1,10 @@
+#-----------------------------------------------------------
+# PlanAhead v14.7 (64-bit)
+# Build 321239 by xbuild on Fri Sep 27 19:29:51 MDT 2013
+# Start of session at: Tue Jun 02 14:27:43 2026
+# Process ID: 58300
+# Log file: D:/xilinxlse/Controller/planAhead_run_1/planAhead.log
+# Journal file: D:/xilinxlse/Controller/planAhead_run_1/planAhead.jou
+#-----------------------------------------------------------
+start_gui
+source D:/xilinxlse/Controller/pa.fromNetlist.tcl

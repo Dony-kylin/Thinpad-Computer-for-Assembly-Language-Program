@@ -1,0 +1,6 @@
+vhdl work "/home/ise/ProFile/CPU/CPU/RegFile.vhd"
+vhdl work "/home/ise/ProFile/CPU/CPU/ALU.vhd"
+vhdl work "/home/ise/ProFile/CPU/CPU/Datapath.vhd"
+vhdl work "/home/ise/ProFile/CPU/CPU/controller.vhd"
+vhdl work "/home/ise/ProFile/CPU/CPU/cpu_top.vhd"
+vhdl work "/home/ise/ProFile/CPU/CPU/tb_cpu.vhd"
